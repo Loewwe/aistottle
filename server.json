@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aistottle/aistottle",
+  "title": "aistottle",
+  "description": "Checked calculations, tax and fee rule libraries, and fact-checks with sources for your AI.",
+  "version": "1.0.0",
+  "websiteUrl": "https://aistottle.com",
+  "icons": [
+    {
+      "src": "https://aistottle.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://aistottle.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aistottle.com/mcp"
+    }
+  ]
+}
